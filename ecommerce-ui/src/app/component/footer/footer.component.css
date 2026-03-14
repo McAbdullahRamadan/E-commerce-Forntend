@@ -1,0 +1,41 @@
+.footer{
+
+  background:var(--nav-bg);
+  padding:60px 0;
+  border-top:1px solid var(--border-color);
+
+  }
+
+  .footer-title{
+  font-weight:700;
+  color:var(--text-color);
+  }
+
+  .footer ul{
+  list-style:none;
+  padding:0;
+  }
+
+  .footer ul li{
+  margin:8px 0;
+  cursor:pointer;
+  color:var(--text-color);
+  opacity:.8;
+  }
+
+  .footer ul li:hover{
+  opacity:1;
+  }
+
+  .social i{
+  font-size:22px;
+  margin-right:10px;
+  cursor:pointer;
+  color:var(--text-color);
+  }
+
+  .copyright{
+  margin-top:20px;
+  color:var(--text-color);
+  opacity:.7;
+  }

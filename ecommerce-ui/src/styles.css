@@ -1,0 +1,31 @@
+/* Light Mode */
+.light-theme{
+  --bg-color:#ffffff;
+  --text-color:#1a1a1a;
+  --nav-bg:#ffffff;
+  --nav-text:#333;
+  --card-bg:#ffffff;
+  --nav-hover:#0d6efd;
+  --nav-dark-light:#1a1a1a;
+  --border-color:#e5e5e5;
+}
+
+.dark-theme{
+  --bg-color:#121212;
+  --text-color:#f1f1f1;
+  --nav-bg:#1e1e1e;
+  --nav-text:#e4e4e4;
+  --nav-dark-light:#ffffff;
+  --nav-hover:#4dabf7;
+  --border-color:#ddd1d1;
+  --card-bg:#1f1f1f;
+}
+
+body{
+  background:var(--bg-color);
+  color:var(--text-color);
+  transition:0.3s;
+}
+.main-container{
+  min-height: 80vh;
+}
